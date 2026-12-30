@@ -55,10 +55,10 @@ nav { display: flex; justify-content: space-between; align-items: center; gap: 2
   display: flex;
   align-items: center;
   color: var(--base);
-  background: linear-gradient(#12243Fcc, #12243Fcc), url("../images/sky.jpg") center / cover, var(--primary);
+  background: linear-gradient(#12243Fcc, #12243Fcc), url("../images/sky.webp") center / cover, var(--primary);
 }
 .hero:hover {
-  background-image: linear-gradient(#12243Faa, #12243Faa), url("../images/sky.jpg");
+  background-image: linear-gradient(#12243Faa, #12243Faa), url("../images/sky.webp");
 }
 .hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); max-width: 750px; line-height: 1.2; }
 .hero p { max-width: 600px; margin: 20px 0 30px; }
